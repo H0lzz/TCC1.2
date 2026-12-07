@@ -22,10 +22,10 @@ Diante disso, o mercado de aplicativos \textit{mobile} de estudo tem crescido, m
 Existem aplicativos dedicados à gestão do tempo, à repetição espaçada de conteúdos e à motivação, porém sempre de forma unicamente dedicada àquele componente.
 Contudo, essa fragmentação exige que o usuário integre manualmente diferentes aplicativos a sua rotina, prejudicando a eficácia e a análise geral do progresso.
 Portanto, a oportunidade de inovação surge na unificação dessas funcionalidades em um único aplicativo, além de trazer novos campos como a gamificação e análises de estresse.
-A necessidade de incluir a gamificação é incentivada pela comunidade acadêmica, que otimiza o aprendizado e o aumento do engajamento \cite{marengo_2025}.
+A necessidade de incluir a gamificação é incentivada pela comunidade acadêmica, que traz o aumento do engajamento \cite{marengo_2025}.
 
 Portanto, este trabalho preenche essa lacuna ao desenvolver um aplicativo integrado e eficiente.
-Dessa maneira, o trabalho apresenta o desenvolvimento de um aplicativo \textit{mobile}, \textit{open source} e gratuito para otimização do aprendizado acadêmico, com o objetivo de integrar as metodologias de estudo mais validadas pela comunidade acadêmica em uma única aplicação, já que
+Dessa maneira, o trabalho apresenta o desenvolvimento de um aplicativo \textit{mobile}, \textit{open source} e gratuito para auxiliar estudantes universitários no processo de preparação para provas, com o objetivo de integrar as metodologias de estudo mais validadas pela comunidade acadêmica em uma única aplicação, já que
 as estratégias de aprendizado e os hábitos de estudo estão diretamente ligados ao desempenho acadêmico \cite{bickerdike_2016}.
 Assim, o presente trabalho desenvolve a engenharia de \textit{software} de uma ferramenta que atende à demanda por uma preparação eficaz, organizada e psicologicamente saudável.
 
@@ -35,7 +35,17 @@ A preparação para avaliações está presente no campo da educação e da qual
 O estudante, muitas vezes sobrecarregado, precisa converter tempo de estudo em retenção a longo prazo e bom desempenho nessas avaliações.
 Esse cenário competitivo exige que o candidato desenvolva estratégias de aprendizagem e hábitos de estudo a fim de alcançar bons resultados.
 Abordagens focadas em habilidades, e não apenas em conteúdo, são suportadas por estudos que confirmam uma associação entre as estratégias de aprendizado, os hábitos de estudo e o desempenho acadêmico \cite{bickerdike_2016}.
-Portanto, o desenvolvimento de uma ferramenta deve ter como foco principal a otimização dessas metodologias.
+Portanto, o desenvolvimento de uma ferramenta deve ter como foco principal apoiar o estudante na aplicação dessas metodologias ao longo do processo de preparação.
+
+Essa distinção entre apoiar o processo e determinar o resultado é sustentada pela teoria da aprendizagem autorregulada.
+Segundo \citeonline{zimmerman_2002}, a autorregulação não é uma habilidade mental nem uma competência de desempenho acadêmico, mas o processo autodirigido pelo qual o estudante transforma suas capacidades mentais em habilidades acadêmicas, sendo a aprendizagem uma atividade que o próprio estudante realiza de forma proativa, e não um evento que simplesmente acontece a ele.
+Esse processo envolve componentes como o estabelecimento de metas, a gestão do tempo, o uso de estratégias de estudo, o automonitoramento e a autoavaliação, organizados em um ciclo de três fases: a antecipação, antes do estudo; o desempenho, durante o estudo; e a autorreflexão, após cada esforço de aprendizagem \cite{zimmerman_2002}.
+Como o aprendizado resulta da ação do próprio estudante, uma ferramenta de \textit{software} não pode garantir ou otimizar esse resultado por si só, mas pode apoiar os processos autorregulatórios dos quais ele depende, o que define o propósito do aplicativo desenvolvido neste trabalho: auxiliar no processo de preparação para provas.
+
+Além disso, o processo de preparação não envolve apenas as estratégias de estudo, mas também a forma como o estudante distribui o seu tempo e cuida da sua condição física e mental.
+Em uma revisão sobre os efeitos da privação de sono no aprendizado, \citeonline{curcio_2006} constataram que estudantes de diferentes níveis de ensino, da escola à universidade, encontram-se cronicamente privados de sono ou com sono de má qualidade, e que a qualidade e a quantidade do sono estão diretamente relacionadas à capacidade de aprendizagem e ao desempenho acadêmico.
+Os autores destacam ainda que estudantes privados de sono tendem a superestimar o próprio desempenho, o que sugere que muitos deles prejudicam seus resultados ao sacrificar horas de sono antes de exames \cite{curcio_2006}.
+Esse cenário evidencia que uma preparação desorganizada, concentrada nos dias que antecedem a prova, compromete o próprio processo de aprendizagem, reforçando a importância de ferramentas que ajudem o estudante a distribuir o estudo ao longo do tempo e a acompanhar o seu bem-estar.
 
 Um dos desafios que a preparação para provas traz é a gestão da ansiedade e o foco.
 O estudo desorganizado e a sensação de perda de controle sobre o volume de material são fatores que intensificam o estresse.
@@ -65,18 +75,24 @@ O sucesso acadêmico é influenciado por componentes estratégicos como habilida
 A literatura, ao analisar o LASSI, especifica que as subescalas de gerenciamento do tempo e autoavaliação são fatores mais fortes no desempenho acadêmico em períodos iniciais \cite{zhou_2016}.
 Isso justifica a seleção destas funcionalidades como elementos centrais do \textit{software}.
 
-No mercado atual de ferramentas de otimização de estudo, as opções são normalmente fragmentadas.
+A escolha de auxiliar o processo de preparação, em vez de buscar otimizar diretamente o aprendizado, também se justifica pela literatura sobre autorregulação.
+\citeonline{zimmerman_2002} aponta que os processos autorregulatórios podem ser ensinados e levam a aumentos na motivação e no desempenho dos estudantes, mas que poucos estudantes são preparados para estudar por conta própria: raramente são incentivados a estabelecer metas específicas, a utilizar estratégias de estudo explícitas ou a autoavaliar o seu trabalho.
+O autor também relata que o simples ato de pedir ao estudante que registre algum aspecto da sua aprendizagem, como a conclusão de tarefas, frequentemente leva a melhorias espontâneas no seu desempenho, efeito denominado reatividade \cite{zimmerman_2002}.
+Cada funcionalidade do aplicativo apoia uma etapa desse ciclo: o cronômetro Pomodoro auxilia na gestão do tempo, a autoavaliação dos \textit{flashcards} com repetição espaçada auxilia na autoavaliação e no uso de estratégias, enquanto os \textit{check-ins} de humor, a sequência de dias de estudo e o progresso de experiência auxiliam no autorregistro e no automonitoramento.
+Somado a isso, a constatação de \citeonline{curcio_2006} de que a privação de sono, frequente em períodos de avaliação, prejudica a capacidade de aprendizagem justifica um aplicativo que incentive o estudo distribuído ao longo do tempo, como faz o algoritmo de repetição espaçada ao agendar as revisões, e que dê atenção ao bem-estar do estudante durante a preparação.
+
+No mercado atual de ferramentas de auxilio aos estudos, as opções são normalmente fragmentadas.
 Existem aplicativos de cronômetros cíclicos, gerenciadores de tarefas e plataformas de \textit{flashcards} com repetição espaçada, mas há a ausência de uma plataforma unificada que colete dados de todas essas interações, impedindo uma visão mais completa do progresso.
 A justificativa deste trabalho está na unificação dessas áreas com a atenção ao bem-estar do estudante, contendo \textit{check-ins} de humor para o autorregistro do nível de ansiedade e estresse percebidos.
-Outra adição do aplicativo é a gamificação, que é uma estratégia validada para a otimização do aprendizado e aumento do engajamento \cite{marengo_2025}.
+Outra adição do aplicativo é a gamificação, que é uma estratégia validada para a melhoria do aprendizado e aumento do engajamento \cite{marengo_2025}.
 
 Finalmente, o desenvolvimento deste trabalho representa uma contribuição ideal para a área de engenharia de \textit{software} e educação.
 Ao projetar uma engenharia de \textit{software} em um aplicativo \textit{open source} e gratuito, o trabalho democratiza o acesso a metodologias de estudo além de disponibilizar um código fonte estruturado conforme as normas da engenharia de \textit{software} para o aprendizado de qualquer pessoa.
-Portanto, este projeto é uma aplicação socialmente relevante da ciência da computação para a otimização educacional.
+Portanto, este projeto é uma aplicação socialmente relevante da ciência da computação para o apoio à preparação acadêmica.
 
 \section{Questão de Pesquisa}
 
-Para fundamentar o desenvolvimento deste trabalho, a questão de pesquisa foi formalmente definida: Como desenvolver um aplicativo móvel integrando ciclos de foco, repetição espaçada, gamificação e autorregistro de bem-estar para apoiar a organização da rotina de estudos de estudantes em preparação para avaliações?
+Para fundamentar o desenvolvimento deste trabalho, a questão de pesquisa foi formalmente definida: Como desenvolver um aplicativo móvel integrando ciclos de foco, repetição espaçada, gamificação e autorregistro de bem-estar para auxiliar no processo de preparação para provas de estudantes universitários?
 
 \section{Objetivos}
 
@@ -84,7 +100,7 @@ Este trabalho possui um objetivo geral e outros cinco objetivos específicos que
 
 \subsection{Objetivo Geral}
 
-Este trabalho possui como objetivo geral desenvolver e avaliar um aplicativo móvel gratuito e de código aberto que integre técnicas de gestão do tempo, repetição espaçada, gamificação e autorregistro de bem-estar para apoiar a organização da rotina de estudos.
+Este trabalho possui como objetivo geral desenvolver um aplicativo móvel gratuito e de código aberto que integre técnicas de gestão do tempo, repetição espaçada, gamificação e autorregistro de bem-estar para auxiliar estudantes universitários no processo de preparação para provas.
 
 \subsection{Objetivos Específicos}
 
@@ -100,7 +116,7 @@ São objetivos específicos deste trabalho:
 
 \item Projetar a arquitetura, o modelo de dados e as interfaces do aplicativo;
 
-\item Implementar e validar as funcionalidades priorizadas.
+\item Implementar as funcionalidades priorizadas e verificar as suas regras de negócio por meio de testes de \textit{software}.
 
 \end{itemize}
 

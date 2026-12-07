@@ -74,6 +74,13 @@ Dispon{\'\i}vel em:
 {CIRILLO, F. \emph{The Pomodoro Technique: The Life-Changing Time-Management
   System}. New York: Currency, 2018.}
 
+\bibitem[Curcio, Ferrara e {\relax De Gennaro} 2006]{curcio_2006}
+\abntrefinfo{Curcio, Ferrara e {\relax De Gennaro}}{CURCIO; FERRARA; {\relax DE
+  GENNARO}}{2006}
+{CURCIO, G.; FERRARA, M.; {\relax DE GENNARO}, L. Sleep loss, learning capacity
+  and academic performance.
+\emph{Sleep Medicine Reviews}, v.~10, n.~5, p. 323--337, 2006.}
+
 \bibitem[{DRAW.IO} 2025]{drawio_2025}
 \abntrefinfo{{DRAW.IO}}{{DRAW.IO}}{2025}
 {{DRAW.IO}. \emph{Draw.io Documentation}. 2025.
@@ -325,5 +332,10 @@ Dispon{\'\i}vel em: \url{https://testdriven.io/test-driven-development/}.}
 {ZHOU, Y.; GRAHAM, L.; WEST, C. The relationship between study strategies and
   academic performance.
 \emph{International Journal of Medical Education}, v.~7, p. 324--332, 2016.}
+
+\bibitem[Zimmerman 2002]{zimmerman_2002}
+\abntrefinfo{Zimmerman}{ZIMMERMAN}{2002}
+{ZIMMERMAN, B.~J. Becoming a self-regulated learner: An overview.
+\emph{Theory Into Practice}, v.~41, n.~2, p. 64--70, 2002.}
 
 \end{thebibliography}
